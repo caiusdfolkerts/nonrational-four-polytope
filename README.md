@@ -1,4 +1,4 @@
-# A nonrational 4-polytope with fifteen vertices
+# A nonrational four-polytope with fifteen vertices
 
 [![Palomar preflight](https://github.com/caiusdfolkerts/palomar-submissions/actions/workflows/fifteen-vertex.yml/badge.svg?branch=main)](https://github.com/caiusdfolkerts/palomar-submissions/actions/runs/45414389435)
 
