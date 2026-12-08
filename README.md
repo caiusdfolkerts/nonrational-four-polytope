@@ -25,6 +25,8 @@ lake build
 
 ## Verification
 
+See the Palomar registry entry [PALOMAR-2026-11-26-000039 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000039&version=1).
+
 [Click here for the verification record](https://github.com/caiusdfolkerts/palomar-submissions/actions/runs/45414389435). Palomar checked that the [proof](Solution.lean#L21) matches the independently written [statement](Challenge.lean#L107) for the explicit fifteen-vertex construction and its realisation fields. The statement file uses a deliberate placeholder for that comparison.
 
 The proofs use only Lean’s standard axioms `propext`, `Classical.choice`, and `Quot.sound`. After building, you can reproduce the axiom audit with the command below.
