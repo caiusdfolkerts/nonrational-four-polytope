@@ -2,6 +2,8 @@
 
 [![Palomar preflight](https://github.com/caiusdfolkerts/palomar-submissions/actions/workflows/fifteen-vertex.yml/badge.svg?branch=main)](https://github.com/caiusdfolkerts/palomar-submissions/actions/runs/45414389435)
 
+[Paper on my website](https://caiusfolkerts.com/research/papers/fifteen-vertex-nonrational-polytope/)
+
 ## Abstract
 
 We construct a convex 4-polytope with fifteen vertices and no rational realisation. This improves Richter-Gebert’s upper bound of thirty-three vertices. The smallest field over which our polytope can be realised is $\mathbb{Q}(\sqrt{5})$.
@@ -25,7 +27,7 @@ lake build
 
 ## Verification
 
-This formalisation is independently verified by Palomar ([PALOMAR-2026-11-26-000039 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000039&version=1)). The entry checks `explicitFifteenVertexField`, the explicit fifteen-vertex construction and its realization-field criterion from Theorem 1.1. In particular, the face lattice has no rational realization.
+This formalisation has been independently verified with Palomar ([PALOMAR-2026-11-26-000039 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000039&version=1)). The entry checks `explicitFifteenVertexField`, the explicit fifteen-vertex construction and its realization-field criterion from Theorem 1.1. In particular, the face lattice has no rational realization.
 
 [Click here for the verification record](https://github.com/caiusdfolkerts/palomar-submissions/actions/runs/45414389435). Palomar checked that the [proof](Solution.lean#L21) matches the independently written [statement](Challenge.lean#L107) for the explicit fifteen-vertex construction and its realisation fields. The statement file uses a deliberate placeholder for that comparison.
 
